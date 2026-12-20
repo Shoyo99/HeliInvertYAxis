@@ -10,14 +10,16 @@ The mod leaves throttle, roll and camera controls unchanged. It activates automa
 
 ## Installation
 
-Close the game and remove any previous version of this mod. **Install only one of the two files below.**
+1. Download the latest HeliInvertYAxis ZIP from this repository's **Releases** page and extract it.
+2. Close the game and remove any previous version of the mod.
+3. Choose your mod loader below and copy **only one** of the two files to the matching folder next to `vodka.exe`.
 
-| Loader | File in the release archive | Destination beside `vodka.exe` |
+| Mod loader | File in the archive | Destination |
 | --- | --- | --- |
 | Vodka native mods (recommended) | `mods/HeliInvertYAxis.dll` | `mods/` |
 | VISE on Vodka (experimental) | `optional/HeliInvertYAxis.asi` | `plugins/` |
 
-Enable the selected loader in Vodka. For keyboard input, enable **Keyboard vehicle controls**. The native DLL works without VISE.
+Enable the selected loader in Vodka. For keyboard input, enable **Keyboard vehicle controls**. 
 
 ## Verification and removal
 
@@ -25,16 +27,6 @@ Check `HeliInvertYAxis.log` beside the plugin for `READY`, then `ACTIVE` in the 
 
 To uninstall, close the game and remove the plugin.
 
-## Build and test
-
-On Linux x86-64 with Python 3, GCC, LLVM 19 and GNU binutils, run the following commands from the repository root.
-
-```sh
-python3 src/build.py
-mkdir -p optional
-cp mods/HeliInvertYAxis.dll optional/HeliInvertYAxis.asi
-sh tests/run.sh
-```
 
 ## License
 
